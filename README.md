@@ -1,6 +1,6 @@
 # 🛡️ Enterprise SOC & Purple Team Homelab
 
-![Status](https://shields.io)
+![Status](https://img.shields.io/badge/github-repo-blue?logo=github)
 ![Focus](https://shields.io)
 ![Framework](https://shields.io)
 
@@ -98,5 +98,5 @@ Each simulation in [`04-incident-response-playbooks/`](./04-incident-response-pl
 
 ## 👤 Author
 **Rizwann Shaik** — *Cybersecurity Analyst | CompTIA Security+ | CEH*  
-* Connect on [LinkedIn](https://linkedin.com) *(replace with your profile URL)*
+* Connect on [LinkedIn](https://www.linkedin.com/in/rizwann-shaik/) 
 * Explore more security write-ups and repositories on [GitHub](https://github.com/Rizwannshaik)
