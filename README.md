@@ -1,8 +1,8 @@
 # 🛡️ Enterprise SOC & Purple Team Homelab
 
-![Status](https://img.shields.io/badge/github-repo-yellow?logo=github)
-![SOC LAB](https://shields.iogithub-repo-blue?logo=github)
-![Framework](https://shields.io)
+![Status](https://img.shields.io/badge/github-Status-yellow?logo=github)
+![SOC LAB](https://img.shields.io/badge/github-SOC_LAB-blue?logo=github)
+
 
 ## 📌 Executive Summary
 This repository documents the end-to-end architecture, deployment, detection engineering, and incident response workflows of a virtualized **Enterprise Security Operations Center (SOC) & Purple Team Homelab**. 
