@@ -4,15 +4,16 @@
 * **CPU** : Intel Core Ultra 9 290hx plus.  
 * **RAM** : 64gb ddr5.
 * **Storage** :  1Tb nvme ssd (splitted)
-* **Hypervisor** : 
+* **Hypervisor** : VMware Workstation Pro 26H1u1
 
 ## Virtual Networks (VMware Virtual Network Editor)
 
 | Network Name | Subnet / CIDR | Adapter Type | Purpose |
 | :--- | :--- | :--- | :--- |
-| **VMnet1 (Host-Only)** | `192.168.10.0/24` | Host-Only | Isolated Malware / Attack Simulation |
+| **VMnet4 (Host-Only)** | `10.10.30.0/24` | Host-Only | Isolated Malware / Attack Simulation |
 | **VMnet8 (NAT)** | `192.168.20.0/24` | NAT | Management & Internet Access (Updates) |
 | **VMnet2 (LAN Segment)** | `10.10.10.0/24` | Internal | Active Directory & Endpoint Traffic |
+| **VMnet4 (Host-Only)** | `10.10.20.0/24` | Host-Only |  SOC MGMT |
 
 ## Virtual Machine Inventory
 
