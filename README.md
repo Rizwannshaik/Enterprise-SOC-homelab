@@ -24,7 +24,7 @@ Built to mirror real-world corporate network segmentation and security telemetry
 
 ![Network Architecture Diagram]
 
-<img width="1426" height="1725" alt="SOC homelab - Network Topology" src="https://github.com/user-attachments/assets/7c442a9f-10df-442e-b6df-102ed134de74"/>
+<img width="496" height="596" alt="image" src="https://github.com/user-attachments/assets/b03ef7d3-08a5-45f8-828d-910bc006b21b" />
 
 ### Network Segmentation (VMware Virtual Switches)
 Traffic between corporate endpoints, management infrastructure, and the attack/DMZ zone is strictly isolated and routed through the OPNsense edge firewall:
