@@ -13,10 +13,10 @@ Built to mirror real-world corporate network segmentation and security telemetry
 
 ## 🎯 Core Objectives & Skills Demonstrated
 * **Network Segmentation & Perimeter Defense:** Configured zero-trust inter-VLAN routing and inline Intrusion Prevention (Suricata IPS) using OPNsense to inspect lateral movement and block malicious payloads.
-* **Endpoint Telemetry & Log Ingestion:** Deployed Sysmon with custom rulesets alongside Wazuh agents across Windows Server (Active Directory) and Windows 11 endpoints to capture granular process, network, and registry events.
-* **SOAR & Threat Intelligence Automation:** Integrated **Wazuh** alerts directly into **TheHive** for case management, utilizing **Cortex** analyzers and **MISP** threat intelligence feeds to automate IOC enrichment.
+* **Endpoint Telemetry & Log Ingestion:** Deployed Sysmon with custom rulesets alongside Splunk/Sentinel agents across Windows Server (Active Directory) and Windows 11 endpoints to capture granular process, network, and registry events.
+* **SOAR & Threat Intelligence Automation:** Integrated **Splunk/Sentinel** alerts directly into **TheHive** for case management, utilizing **Cortex** analyzers and **MISP** threat intelligence feeds to automate IOC enrichment.
 * **DFIR & Live Response:** Leveraged **Velociraptor** for rapid artifact collection, memory/disk triage, and remote host quarantine during simulated incidents.
-* **Detection Engineering & Purple Teaming:** Executed adversary emulation techniques mapped to the **MITRE ATT&CK** framework (via Kali Linux & Atomic Red Team) and authored custom Wazuh detection rules and Sigma conversions.
+* **Detection Engineering & Purple Teaming:** Executed adversary emulation techniques mapped to the **MITRE ATT&CK** framework (via Kali Linux & Atomic Red Team) and authored custom Splunk/Sentinel detection rules and Sigma conversions.
 
 ---
 
@@ -44,9 +44,9 @@ Hosted on a high-performance local workstation (**64GB DDR5 RAM / NVMe Storage**
 | Node / Hostname | OS / Platform | IP Address | vCPU / RAM | Installed Security & Infrastructure Stack |
 | :--- | :--- | :--- | :--- | :--- |
 | **`01-OPNsense-FW`** | FreeBSD | `10.10.10.1` / `.20.1` / `.30.1` | 2 vCPU / 4 GB | OPNsense Edge Firewall, **Suricata IPS** (ET Open Rulesets), DHCP/DNS |
-| **`02-SOC-Stack`** | Ubuntu Server 24.04 | `10.10.20.10` | 6 vCPU / 24 GB | **Docker Compose:** Wazuh (SIEM), TheHive (Case Mgmt), Cortex (SOAR), MISP (Threat Intel), Velociraptor (DFIR) |
-| **`03-AD-DC01`** | Windows Server 2022 | `10.10.10.10` | 2 vCPU / 4 GB | Active Directory Domain Services, DNS, Sysmon, Wazuh Agent |
-| **`04-WIN11-CLIENT`** | Windows 11 Pro | `10.10.10.20` | 2 vCPU / 6 GB | Corporate Endpoint, Sysmon (Custom Config), Wazuh Agent, Velociraptor Client |
+| **`02-SOC-Stack`** | Ubuntu Server 24.04 | `10.10.20.10` | 6 vCPU / 24 GB | **Docker Compose:** Splunk/Sentinel (SIEM), TheHive (Case Mgmt), Cortex (SOAR), MISP (Threat Intel), Velociraptor (DFIR) |
+| **`03-AD-DC01`** | Windows Server 2022 | `10.10.10.10` | 2 vCPU / 4 GB | Active Directory Domain Services, DNS, Sysmon, Splunk/Sentinel Agent |
+| **`04-WIN11-CLIENT`** | Windows 11 Pro | `10.10.10.20` | 2 vCPU / 6 GB | Corporate Endpoint, Sysmon (Custom Config), Splunk/Sentinel Agent, Velociraptor Client |
 | **`05-KALI-RED`** | Kali Linux | `10.10.30.50` | 2 vCPU / 6 GB | Atomic Red Team, Metasploit, Impacket, BloodHound, Nmap |
 | **`06-VULN-TARGET`** | Ubuntu / Win Server | `10.10.30.60` | 2 vCPU / 4 GB | *(Boot-on-Demand)* Metasploitable 3 / OWASP Broken Web Apps |
 
@@ -66,11 +66,11 @@ enterprise-soc-homelab/
 │   ├── docker-compose.yml           # Unified SIEM/SOAR/DFIR container orchestration
 │   └── sysmon-config.xml            # Customized Sysmon telemetry filtering configuration
 ├── 03-detection-engineering/
-│   ├── custom-wazuh-rules/          # Custom XML rules for lateral movement & credential access
+│   ├── custom-Splunk/Sentinel-rules/          # Custom XML rules for lateral movement & credential access
 │   └── sigma-conversions/           # Sigma rules translated to SIEM detection queries
 └── 04-incident-response-playbooks/
     ├── IR-01-network-recon-ips.md   # Nmap/Exploit simulation caught by Suricata IPS
-    ├── IR-02-kerberoasting.md       # AD credential attack detection via Sysmon & Wazuh
+    ├── IR-02-kerberoasting.md       # AD credential attack detection via Sysmon & Splunk/Sentinel
     └── IR-03-phishing-to-c2.md      # End-to-end triage with TheHive, Cortex, MISP & Velociraptor
 ```
 
@@ -81,9 +81,9 @@ Each simulation in [`04-incident-response-playbooks/`](./04-incident-response-pl
 
 | Case ID | Scenario | MITRE ATT&CK Techniques | Detection & Response Stack | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **IR-01** | Perimeter Reconnaissance & Exploit Attempt | `T1595`, `T1190` | Suricata IPS → Wazuh | 🟡 Planned |
-| **IR-02** | Active Directory Kerberoasting & Lateral Movement | `T1558.003`, `T1021` | Sysmon → Wazuh → TheHive | 🟡 Planned |
-| **IR-03** | Malicious Payload Execution & C2 Beaconing | `T1059.001`, `T1071` | Wazuh → Cortex/MISP → Velociraptor | 🟡 Planned |
+| **IR-01** | Perimeter Reconnaissance & Exploit Attempt | `T1595`, `T1190` | Suricata IPS → Splunk/Sentinel | 🟡 Planned |
+| **IR-02** | Active Directory Kerberoasting & Lateral Movement | `T1558.003`, `T1021` | Sysmon → Splunk/Sentinel → TheHive | 🟡 Planned |
+| **IR-03** | Malicious Payload Execution & C2 Beaconing | `T1059.001`, `T1071` | Splunk/Sentinel → Cortex/MISP → Velociraptor | 🟡 Planned |
 
 ---
 
@@ -91,7 +91,7 @@ Each simulation in [`04-incident-response-playbooks/`](./04-incident-response-pl
 - [x] **Phase 1:** Network Segmentation (`VMnet2/3/4`), OPNsense Edge Firewall & Suricata IPS
 - [ ] **Phase 2:** Ubuntu Server Deployment & Dockerized SIEM/SOAR/DFIR Stack
 - [ ] **Phase 3:** Windows Server Active Directory Domain & Sysmon Telemetry Pipeline
-- [ ] **Phase 4:** SOAR Automation (Wazuh Webhook → TheHive/Cortex/MISP Enrichment)
+- [ ] **Phase 4:** SOAR Automation (Splunk/Sentinel Webhook → TheHive/Cortex/MISP Enrichment)
 - [ ] **Phase 5:** Purple Team Attack Simulations & L2 Incident Response Case Reports
 
 ---
