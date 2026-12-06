@@ -1,7 +1,7 @@
 # 🛡️ Enterprise SOC & Purple Team Homelab
 
-![Status](https://img.shields.io/badge/github-repo-blue?logo=github)
-![Focus](https://shields.io)
+![Status](https://img.shields.io/badge/github-repo-yellow?logo=github)
+![SOC LAB](https://shields.iogithub-repo-blue?logo=github)
 ![Framework](https://shields.io)
 
 ## 📌 Executive Summary
