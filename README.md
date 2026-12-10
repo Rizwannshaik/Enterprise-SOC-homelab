@@ -89,7 +89,7 @@ Each simulation in [`04-incident-response-playbooks/`](./04-incident-response-pl
 
 ## 🚀 Roadmap & Progress Tracker
 - [x] **Phase 1:** Network Segmentation (`VMnet2/3/4`), OPNsense Edge Firewall & Suricata IPS
-- [ ] **Phase 2:** Ubuntu Server Deployment & Dockerized SIEM/SOAR/DFIR Stack
+- [x] **Phase 2:** Ubuntu Server Deployment & Dockerized SIEM/SOAR/DFIR Stack
 - [ ] **Phase 3:** Windows Server Active Directory Domain & Sysmon Telemetry Pipeline
 - [ ] **Phase 4:** SOAR Automation (Splunk/Sentinel Webhook → TheHive/Cortex/MISP Enrichment)
 - [ ] **Phase 5:** Purple Team Attack Simulations & L2 Incident Response Case Reports
