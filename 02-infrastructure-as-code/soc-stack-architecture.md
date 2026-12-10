@@ -10,7 +10,7 @@ To maximize hardware efficiency on a single 24GB RAM Ubuntu Server (`10.10.20.10
 | **Splunk Enterprise** | Docker | `http://10.10.20.10:8001` | `9997/tcp` (UF)<br>`8088/tcp` (HEC)<br>`514/udp` (Syslog) | Centralized log ingestion (`windows`, `firewall`, `soar` indexes), SPL threat hunting, and correlation alerts. |
 | **TheHive 5** | Docker | `http://10.10.20.10:9000` | Internal Docker Bridge | Incident case management, observable tracking, and alert triage workflows. |
 | **Cortex** | Docker | `http://10.10.20.10:9001` | Internal Docker Bridge | Automated IOC enrichment (file hashes, IPs, domains) via MISP and VirusTotal analyzers. |
-| **MISP** | Docker | `https://10.10.20.10:443` | Internal API (`443`) | Open-source threat intelligence platform ingesting CIRCL and abuse.ch IOC feeds. |
+| **MISP** | Docker | `https://10.10.20.10:8443` | Internal API (`8443`) | Open-source threat intelligence platform ingesting CIRCL and abuse.ch IOC feeds. |
 | **Velociraptor** | Native Binary | `https://10.10.20.10:8889` | `8000/tcp` (VQL Frontend) | Live endpoint artifact collection, memory/registry triage, and remote host quarantine. |
 
 ## 3. Kernel & Host Optimizations
