@@ -1,4 +1,5 @@
 cd ~/soc-stack/thehive-cortex
+
 cat << 'EOF' > docker-compose.yml
 services:
   opensearch:
@@ -27,7 +28,7 @@ services:
     restart: unless-stopped
 
   minio:
-    image: minio/minio:latest
+    image: pgsty/minio:latest
     container_name: thehive-minio
     command: server /data --console-address ":9091"
     environment:
@@ -85,5 +86,6 @@ volumes:
   minio-data:
   cortex-data:
 EOF
+
 
 docker compose up -d
