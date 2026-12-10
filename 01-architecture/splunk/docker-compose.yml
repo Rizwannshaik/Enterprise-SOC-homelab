@@ -1,0 +1,28 @@
+cd ~/soc-stack/splunk
+cat << 'EOF' > docker-compose.yml
+services:
+  splunk:
+    image: splunk/splunk:latest
+    container_name: splunk-siem
+    hostname: splunk-siem
+    environment:
+      - SPLUNK_START_ARGS=--accept-license
+      - SPLUNK_GENERAL_TERMS=--accept-sgt-current-at-splunk-com
+      - SPLUNK_PASSWORD=${SPLUNK_PASSWORD:-ChangeMe123!}
+      - SPLUNK_ADD=udp 514 -sourcetype syslog -index firewall
+    ports:
+      - "8001:8000"     # Splunk Web UI
+      - "9997:9997"     # Splunk Universal Forwarder receiver
+      - "8088:8088"     # HTTP Event Collector (HEC)
+      - "514:514/udp"   # Direct Syslog receiver for OPNsense & Suricata
+    volumes:
+      - splunk-var:/opt/splunk/var
+      - splunk-etc:/opt/splunk/etc
+    restart: unless-stopped
+
+volumes:
+  splunk-var:
+  splunk-etc:
+EOF
+
+docker compose up -d
