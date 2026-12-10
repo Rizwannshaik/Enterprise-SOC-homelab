@@ -45,6 +45,8 @@ services:
       - opensearch
     ports:
       - "9001:9001"
+    environment:
+      - es_uri=http://opensearch:9200
     volumes:
       - cortex-data:/opt/cortex/data
       - /var/run/docker.sock:/var/run/docker.sock
@@ -76,8 +78,10 @@ services:
       - "--s3-secret-key"
       - "${MINIO_PASSWORD:-ChangeMe123!}"
       - "--s3-use-path-access-style"
-      - "--cortex-url"
-      - "http://cortex:9001"
+      - "--cortex-hostnames"
+      - "cortex"
+      - "--cortex-port"
+      - "9001"
     restart: unless-stopped
 
 volumes:
@@ -87,5 +91,4 @@ volumes:
   cortex-data:
 EOF
 
-
-docker compose up -d
+sudo docker compose up -d
