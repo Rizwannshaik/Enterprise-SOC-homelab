@@ -44,7 +44,7 @@ Hosted on a high-performance local workstation (**64GB DDR5 RAM / NVMe Storage**
 | Node / Hostname | OS / Platform | IP Address | vCPU / RAM | Installed Security & Infrastructure Stack |
 | :--- | :--- | :--- | :--- | :--- |
 | **`01-OPNsense-FW`** | FreeBSD | `10.10.10.1` / `.20.1` / `.30.1` | 2 vCPU / 4 GB | OPNsense Edge Firewall, **Suricata IPS** (ET Open Rulesets), DHCP/DNS |
-| **`02-SOC-Stack`** | Ubuntu Server 24.04 | `10.10.20.10` | 6 vCPU / 24 GB | **Docker Compose:** Splunk/Sentinel (SIEM), TheHive (Case Mgmt), Cortex (SOAR), MISP (Threat Intel), Velociraptor (DFIR) |
+| **`02-SOC-Stack`** | Ubuntu Server 24.04 | `10.10.20.10` | 6 vCPU / 24 GB | **Docker Compose:** Splunk/Sentinel (SIEM), TheHive (Case Management), Cortex (SOAR), MISP (Threat Intel), Velociraptor (DFIR) |
 | **`03-AD-DC01`** | Windows Server 2022 | `10.10.10.10` | 2 vCPU / 4 GB | Active Directory Domain Services, DNS, Sysmon, Splunk/Sentinel Agent |
 | **`04-WIN11-CLIENT`** | Windows 11 Pro | `10.10.10.20` | 2 vCPU / 6 GB | Corporate Endpoint, Sysmon (Custom Config), Splunk/Sentinel Agent, Velociraptor Client |
 | **`05-KALI-RED`** | Kali Linux | `10.10.30.50` | 2 vCPU / 6 GB | Atomic Red Team, Metasploit, Impacket, BloodHound, Nmap |
