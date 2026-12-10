@@ -1,0 +1,89 @@
+cd ~/soc-stack/thehive-cortex
+cat << 'EOF' > docker-compose.yml
+services:
+  opensearch:
+    image: opensearchproject/opensearch:2.11.1
+    container_name: thehive-opensearch
+    environment:
+      - discovery.type=single-node
+      - "OPENSEARCH_JAVA_OPTS=-Xms2g -Xmx2g"
+      - DISABLE_SECURITY_PLUGIN=true
+    ulimits:
+      memlock: { soft: -1, hard: -1 }
+      nofile: { soft: 65536, hard: 65536 }
+    volumes:
+      - opensearch-data:/usr/share/opensearch/data
+    restart: unless-stopped
+
+  cassandra:
+    image: cassandra:4.1
+    container_name: thehive-cassandra
+    environment:
+      - CASSANDRA_CLUSTER_NAME=TheHiveCluster
+      - MAX_HEAP_SIZE=2G
+      - HEAP_NEWSIZE=512M
+    volumes:
+      - cassandra-data:/var/lib/cassandra
+    restart: unless-stopped
+
+  minio:
+    image: minio/minio:latest
+    container_name: thehive-minio
+    command: server /data --console-address ":9091"
+    environment:
+      - MINIO_ROOT_USER=${MINIO_USER:-minioadmin}
+      - MINIO_ROOT_PASSWORD=${MINIO_PASSWORD:-ChangeMe123!}
+    volumes:
+      - minio-data:/data
+    restart: unless-stopped
+
+  cortex:
+    image: thehiveproject/cortex:latest
+    container_name: cortex-soar
+    depends_on:
+      - opensearch
+    ports:
+      - "9001:9001"
+    volumes:
+      - cortex-data:/opt/cortex/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
+
+  thehive:
+    image: strangebee/thehive:5.2
+    container_name: thehive-soar
+    depends_on:
+      - opensearch
+      - cassandra
+      - minio
+      - cortex
+    ports:
+      - "9000:9000"
+    command:
+      - "--secret"
+      - "${THEHIVE_SECRET:-ChangeMeSuperSecretKey123!}"
+      - "--cql-hostnames"
+      - "cassandra"
+      - "--index-backend"
+      - "opensearch"
+      - "--es-hostnames"
+      - "opensearch"
+      - "--s3-endpoint"
+      - "http://minio:9000"
+      - "--s3-access-key"
+      - "${MINIO_USER:-minioadmin}"
+      - "--s3-secret-key"
+      - "${MINIO_PASSWORD:-ChangeMe123!}"
+      - "--s3-use-path-access-style"
+      - "--cortex-url"
+      - "http://cortex:9001"
+    restart: unless-stopped
+
+volumes:
+  opensearch-data:
+  cassandra-data:
+  minio-data:
+  cortex-data:
+EOF
+
+docker compose up -d
