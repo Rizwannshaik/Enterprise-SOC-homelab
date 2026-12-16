@@ -24,7 +24,9 @@ Built to mirror real-world corporate network segmentation and security telemetry
 
 ![Network Architecture Diagram]
 
-<img width="496" height="596" alt="image" src="https://github.com/user-attachments/assets/b03ef7d3-08a5-45f8-828d-910bc006b21b" />
+
+<img width="2150" height="995" alt="diagram (2)" src="https://github.com/user-attachments/assets/949df6db-5186-4ed3-91f0-f5fad4444a52" />
+
 
 ### Network Segmentation (VMware Virtual Switches)
 Traffic between corporate endpoints, management infrastructure, and the attack/DMZ zone is strictly isolated and routed through the OPNsense edge firewall:
