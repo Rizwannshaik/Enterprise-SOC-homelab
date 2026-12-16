@@ -1,0 +1,112 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2150.4 995.05" width="2150.4" height="995.05" id="m815d40__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--dotted .m-path,.mercat .m-edge--dotted{stroke-dasharray:2 3}.mercat .m-edge--thick .m-path,.mercat .m-edge--thick{stroke-width:2.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m815d40__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m815d40__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#m815d40__root .m-node .flowchart-divider,#m815d40__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#m815d40__root .m-edge--dotted .m-path{stroke-dasharray:3 3}#m815d40__root .m-group&gt;.m-shape{stroke:none}#m815d40__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#m815d40__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <style data-mercat-style="diagram">#m815d40__root .m-s0 .m-shape,#m815d40__root .m-s0 .m-path{fill:#c2410c;stroke:#9a3412;stroke-width:2px}#m815d40__root .m-s0 .m-label,#m815d40__root .m-s0.m-label{fill:#ffffff}#m815d40__root .m-s1 .m-shape,#m815d40__root .m-s1 .m-path{fill:#1e293b;stroke:#475569;stroke-width:2px}#m815d40__root .m-s1 .m-label,#m815d40__root .m-s1.m-label{fill:#ffffff}#m815d40__root .m-s2 .m-shape,#m815d40__root .m-s2 .m-path{fill:#1e3a8a;stroke:#1d4ed8;stroke-width:2px}#m815d40__root .m-s2 .m-label,#m815d40__root .m-s2.m-label{fill:#ffffff}#m815d40__root .m-s3 .m-shape,#m815d40__root .m-s3 .m-path{fill:#dc2626;stroke:#991b1b;stroke-width:3px}#m815d40__root .m-s3 .m-label,#m815d40__root .m-s3.m-label{fill:#ffffff}#m815d40__root .m-s4 .m-shape,#m815d40__root .m-s4 .m-path{fill:#0f766e;stroke:#115e59;stroke-width:2px}#m815d40__root .m-s4 .m-label,#m815d40__root .m-s4.m-label{fill:#ffffff}#m815d40__root .m-s5 .m-shape,#m815d40__root .m-s5 .m-path{fill:#fef2f2;stroke:#dc2626;stroke-width:2px;stroke-dasharray:5,5}#m815d40__root .m-s5 .m-label,#m815d40__root .m-s5.m-label{fill:#7f1d1d}#m815d40__root.dark .m-s0 .m-shape,#m815d40__root.dark .m-s0 .m-path{fill:#401909;stroke:#e44e1c}#m815d40__root.dark .m-s1 .m-shape,#m815d40__root.dark .m-s1 .m-path{stroke:#6a7d9a}#m815d40__root.dark .m-s2 .m-shape,#m815d40__root.dark .m-s2 .m-path{stroke:#5078e7}#m815d40__root.dark .m-s3 .m-shape,#m815d40__root.dark .m-s3 .m-path{fill:#421010;stroke:#da2d2d}#m815d40__root.dark .m-s5 .m-shape,#m815d40__root.dark .m-s5 .m-path{fill:#681010;stroke:#e55c5c}#m815d40__root.dark .m-s5 .m-label,#m815d40__root.dark .m-s5.m-label{fill:#f1f1f1}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-35, -83)">
+    <defs>
+      <marker id="m815d40__mk-arrow-s25" refX="12.2" refY="4.39" markerWidth="13.94" markerHeight="8.78" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 13.94 4.39 L 0 8.78 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+      <marker id="m815d40__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-group" id="m815d40__group__LAN" data-role="container">
+      <rect x="619.88" y="133.33" width="366.24" height="668.33" rx="6" ry="6" class="m-shape"/>
+      <path d="M 619.88 139.33 Q 619.88 133.33, 625.88 133.33 L 980.11 133.33 Q 986.11 133.33, 986.11 139.33 L 986.11 161.33 L 619.88 161.33 Z" class="m-header"/>
+      <line x1="619.88" y1="161.33" x2="986.11" y2="161.33" class="flowchart-divider"/>
+      <rect x="619.88" y="133.33" width="366.24" height="668.33" rx="6" ry="6" class="m-frame"/>
+      <text x="631.88" y="147.33" class="m-label flowchart-subgraph-title t-group" text-anchor="start">🏢 Corporate LAN — VMnet2 (10.10.10.0/24)</text>
+    </g>
+    <g class="m-node m-group" id="m815d40__group__MGMT" data-role="container">
+      <rect x="1066.11" y="133.33" width="490.82" height="929.73" rx="6" ry="6" class="m-shape"/>
+      <path d="M 1066.11 139.33 Q 1066.11 133.33, 1072.11 133.33 L 1550.94 133.33 Q 1556.94 133.33, 1556.94 139.33 L 1556.94 161.33 L 1066.11 161.33 Z" class="m-header"/>
+      <line x1="1066.11" y1="161.33" x2="1556.94" y2="161.33" class="flowchart-divider"/>
+      <rect x="1066.11" y="133.33" width="490.82" height="929.73" rx="6" ry="6" class="m-frame"/>
+      <text x="1078.11" y="147.33" class="m-label flowchart-subgraph-title t-group" text-anchor="start">🔒 Security &amp; Management VLAN — VMnet3 (10.10.20.0/24)</text>
+    </g>
+    <g class="m-node m-group" id="m815d40__group__DMZ" data-role="container">
+      <rect x="1636.94" y="133.33" width="533.46" height="668.33" rx="6" ry="6" class="m-shape"/>
+      <path d="M 1636.94 139.33 Q 1636.94 133.33, 1642.94 133.33 L 2164.4 133.33 Q 2170.4 133.33, 2170.4 139.33 L 2170.4 161.33 L 1636.94 161.33 Z" class="m-header"/>
+      <line x1="1636.94" y1="161.33" x2="2170.4" y2="161.33" class="flowchart-divider"/>
+      <rect x="1636.94" y="133.33" width="533.46" height="668.33" rx="6" ry="6" class="m-frame"/>
+      <text x="1648.94" y="147.33" class="m-label flowchart-subgraph-title t-group" text-anchor="start">⚔️ DMZ &amp; Adversary Emulation Zone — VMnet4 (10.10.30.0/24)</text>
+    </g>
+    <g class="m-node m-edge m-edge--thick" id="m815d40__edge__Internet__OPNsense__0" data-role="connector">
+      <path d="M 294.94 337.1 L 294.94 453.61" class="m-path" marker-start="url(#m815d40__mk-arrow-s25)" marker-end="url(#m815d40__mk-arrow-s25)"/>
+    </g>
+    <g class="m-node m-edge m-edge--dotted" id="m815d40__edge__OPNsense__Policy__0" data-role="connector">
+      <path d="M 191.82 526.05 L 191.82 694.05" class="m-path"/>
+    </g>
+    <g class="m-node m-edge" id="m815d40__edge__HostAdmin__SOC__0" data-role="connector">
+      <path d="M 1311.52 773.2 L 1311.52 937.2" class="m-path" marker-end="url(#m815d40__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge m-edge--thick" id="m815d40__edge__OPNsense__DC__0" data-role="connector">
+      <path d="M 260.56 527.8 L 260.56 628.5 Q 260.56 634.5, 266.56 634.5 L 618.13 634.5" class="m-path" marker-start="url(#m815d40__mk-arrow-s25)" marker-end="url(#m815d40__mk-arrow-s25)"/>
+    </g>
+    <g class="m-node m-edge m-edge--thick" id="m815d40__edge__OPNsense__HostAdmin__0" data-role="connector">
+      <path d="M 329.31 527.8 L 329.31 616.73 Q 329.31 622.73, 335.31 622.73 L 1064.37 622.73" class="m-path" marker-start="url(#m815d40__mk-arrow-s25)" marker-end="url(#m815d40__mk-arrow-s25)"/>
+    </g>
+    <g class="m-node m-edge m-edge--thick" id="m815d40__edge__OPNsense__Kali__0" data-role="connector">
+      <path d="M 398.06 527.8 L 398.06 596.5 Q 398.06 602.5, 404.06 602.5 L 1635.19 602.5" class="m-path" marker-start="url(#m815d40__mk-arrow-s25)" marker-end="url(#m815d40__mk-arrow-s25)"/>
+    </g>
+    <g class="m-node m-node--rect m-s0" id="m815d40__node__Vuln" data-role="vertex">
+      <rect x="1778.51" y="181.33" width="250.32" height="70.7" class="m-shape"/>
+      <text x="1903.67" y="216.68" class="m-label t-label" text-anchor="middle"><tspan x="1903.67" dy="-16.9px">🎯 06-VULN-TARGET (10.10.30.60)</tspan><tspan x="1903.67" dy="16.9px">Metasploitable 3 / OWASP BWA</tspan><tspan x="1903.67" dy="16.9px">(Boot-on-Demand)</tspan></text>
+    </g>
+    <g class="m-node m-node--circle m-s1" id="m815d40__node__Internet" data-role="vertex">
+      <circle cx="294.94" cy="216.68" r="118.68" class="m-shape"/>
+      <text x="294.94" y="216.68" class="m-label t-label" text-anchor="middle"><tspan x="294.94" dy="-8.45px">🌐 External Internet / Threat Feeds</tspan><tspan x="294.94" dy="16.9px">(VMnet8 NAT - 192.168.x.0/24)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s2" id="m815d40__node__Win11" data-role="vertex">
+      <rect x="666.26" y="181.33" width="273.46" height="70.7" class="m-shape"/>
+      <text x="802.99" y="216.68" class="m-label t-label" text-anchor="middle"><tspan x="802.99" dy="-16.9px">💻 04-WIN11-CLIENT (10.10.10.20)</tspan><tspan x="802.99" dy="16.9px">Windows 11 Pro Endpoint</tspan><tspan x="802.99" dy="16.9px">Sysmon, Splunk UF, Velociraptor Client</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s3" id="m815d40__node__OPNsense" data-role="vertex">
+      <rect x="111.07" y="455.35" width="367.73" height="70.7" class="m-shape"/>
+      <text x="294.94" y="490.7" class="m-label t-label" text-anchor="middle"><tspan x="294.94" dy="-16.9px">🛡️ 01-OPNsense-FW</tspan><tspan x="294.94" dy="16.9px">OPNsense Edge Firewall + Suricata IPS</tspan><tspan x="294.94" dy="16.9px">LAN: 10.10.10.1 | MGMT: 10.10.20.1 | DMZ: 10.10.30.1</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s0" id="m815d40__node__Kali" data-role="vertex">
+      <rect x="1764.73" y="710.95" width="277.87" height="70.7" class="m-shape"/>
+      <text x="1903.67" y="746.3" class="m-label t-label" text-anchor="middle"><tspan x="1903.67" dy="-16.9px">🐉 05-KALI-RED (10.10.30.50)</tspan><tspan x="1903.67" dy="16.9px">Kali Linux Offensive Box</tspan><tspan x="1903.67" dy="16.9px">Atomic Red Team, Metasploit, Impacket</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s2" id="m815d40__node__DC" data-role="vertex">
+      <rect x="656.74" y="710.95" width="292.5" height="70.7" class="m-shape"/>
+      <text x="802.99" y="746.3" class="m-label t-label" text-anchor="middle"><tspan x="802.99" dy="-16.9px">🖥️ 03-AD-DC01 (10.10.10.10)</tspan><tspan x="802.99" dy="16.9px">Windows Server 2022</tspan><tspan x="802.99" dy="16.9px">Active Directory, DNS, Sysmon, Splunk UF</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s4" id="m815d40__node__HostAdmin" data-role="vertex">
+      <rect x="1155.04" y="719.4" width="312.96" height="53.8" class="m-shape"/>
+      <text x="1311.52" y="746.3" class="m-label t-label" text-anchor="middle"><tspan x="1311.52" dy="-8.45px">👨‍💻 Analyst Workstation (Windows 11 Host)</tspan><tspan x="1311.52" dy="16.9px">Web Dashboards &amp; SSH Management</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s5" id="m815d40__node__Policy" data-role="vertex">
+      <rect x="50" y="694.05" width="489.88" height="104.5" class="m-shape"/>
+      <text x="294.94" y="746.3" class="m-label t-label" text-anchor="middle"><tspan x="294.94" dy="-33.8px">📋 OPNsense Inter-VLAN Routing &amp; IPS Policy</tspan><tspan x="294.94" dy="16.9px">• LAN ➔ MGMT: Allow TCP 9997, 8088 (Splunk) &amp; TCP 8001 (Velociraptor)</tspan><tspan x="294.94" dy="16.9px">• FW ➔ MGMT: Forward Suricata IPS &amp; Firewall Logs (Syslog UDP 514)</tspan><tspan x="294.94" dy="16.9px">• DMZ ➔ LAN: Controlled Attack Traffic (Inspected by Suricata IPS)</tspan><tspan x="294.94" dy="16.9px">• LAN / DMZ ➔ MGMT (All Other Ports): BLOCKED</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s4" id="m815d40__node__SOC" data-role="vertex">
+      <rect x="1176.92" y="938.55" width="269.2" height="104.5" class="m-shape"/>
+      <text x="1311.52" y="990.8" class="m-label t-label" text-anchor="middle"><tspan x="1311.52" dy="-33.8px">⚙️ 02-SOC-Stack (10.10.20.10)</tspan><tspan x="1311.52" dy="16.9px">Ubuntu Server 24.04 (Docker Host)</tspan><tspan x="1311.52" dy="16.9px">• Splunk SIEM (8005) • TheHive (9000)</tspan><tspan x="1311.52" dy="16.9px">• Cortex SOAR (9001) • MISP (8443)</tspan><tspan x="1311.52" dy="16.9px">• Velociraptor DFIR (8889)</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="259.29" y="384.2" width="71.29" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="294.94" y="395.35" class="m-label t-edge" text-anchor="middle">WAN (em0)</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1237.64" y="844.73" width="147.77" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1311.52" y="855.88" class="m-label t-edge" text-anchor="middle">Web UIs (10.10.20.1 / .10)</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="202.94" y="569.13" width="115.25" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="260.56" y="580.28" class="m-label t-edge" text-anchor="middle">LAN Interface (em1)</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="636.16" y="611.58" width="123.1" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="697.71" y="622.73" class="m-label t-edge" text-anchor="middle">OPT1 Interface (em2)</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1140.58" y="591.35" width="123.1" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1202.13" y="602.5" class="m-label t-edge" text-anchor="middle">OPT2 Interface (em3)</text>
+    </g>
+  </g>
+</svg>
