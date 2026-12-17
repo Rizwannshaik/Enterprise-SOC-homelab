@@ -721,7 +721,7 @@
             <interface/>
             <counters>0</counters>
             <updatefreq/>
-            <content>8000
+            <content>8001
 9997
 8088</content>
             <password/>
@@ -974,7 +974,7 @@
         <general>
           <enabled>0</enabled>
           <http_host>127.0.0.1</http_host>
-          <http_port>8000</http_port>
+          <http_port>8001</http_port>
         </general>
       </ctrl_agent>
       <ddns version="1.0.0" persisted_at="1796509259.12" description="Kea Dynamic DNS configuration">
